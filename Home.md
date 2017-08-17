@@ -1,1 +1,1 @@
-Welcome to the tinkoff-asdk-android wiki!
+# [Changelogs](https://github.com/TinkoffCreditSystems/tinkoff-asdk-android/wiki/Changelogs)

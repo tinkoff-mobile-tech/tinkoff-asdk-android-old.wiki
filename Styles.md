@@ -19,3 +19,11 @@
         <item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>
 </style>
 ```
+* `<item name="acqTitleTextViewStyle">@style/AcquiringTitleStyle</item>` - стиль заголовка
+* `<item name="acqTextViewStyle">@style/AcquiringTitleStyle</item>` - стиль описания
+* `<item name="acqEditTextStyle">@style/AcquiringFieldStyle</item>` - стиль для блоков ввода текста, в частности ввода карты и Email
+* `<item name="acqContentViewStyle">@style/AcquiringContentView</item>` - стиль для области контента. Применяется к `LinearLayout`
+* `<item name="acqButtonStyle">@style/AcquiringButtonStyle</item>`- стиль кнопки оплатить
+* `<item name="acqAccentTextStyle">@style/AcquiringAccentTextStyle</item>`- стиль для кнопки изменить данные карты. Применяется к `TextView`
+* `<item name="acqItemsStyle">@style/AcquiringListItems</item>` -  стиль ячеек для отображения привязанных карт. Применятся к `LinearLayout` и `FrameLayout`
+* `<item name="acqItemsDividerStyle">@style/AcquiringItemsDivider</item>` - стиль раздилителя ячеек для отображения привязанных карт

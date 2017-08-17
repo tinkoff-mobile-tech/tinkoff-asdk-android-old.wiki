@@ -19,6 +19,7 @@
         <item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>
 </style>
 ```
+Во всех темах используются стандартные `android:` атрибуты кроме, `acqKeyboardStyle`
 * `<item name="acqTitleTextViewStyle">@style/AcquiringTitleStyle</item>` - стиль заголовка
 * `<item name="acqTextViewStyle">@style/AcquiringTitleStyle</item>` - стиль описания
 * `<item name="acqEditTextStyle">@style/AcquiringFieldStyle</item>` - стиль для блоков ввода текста, в частности ввода карты и Email
@@ -27,3 +28,9 @@
 * `<item name="acqAccentTextStyle">@style/AcquiringAccentTextStyle</item>`- стиль для кнопки изменить данные карты. Применяется к `TextView`
 * `<item name="acqItemsStyle">@style/AcquiringListItems</item>` -  стиль ячеек для отображения привязанных карт. Применятся к `LinearLayout` и `FrameLayout`
 * `<item name="acqItemsDividerStyle">@style/AcquiringItemsDivider</item>` - стиль раздилителя ячеек для отображения привязанных карт
+* `<item name="acqPriceLayoutStyle">@style/AcquiringPriceLayoutStyle</item>` - стиль для блока отображаения суммы. Применяется к `LinearLayout`
+* `<item name="acqPayFormTitle">@string/acq_screen_title</item>` - не используется
+* `<item name="acqCardIcons">@style/AcquiringCardSystemsIcons</item>` - не используется
+* `<item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>`- стиль для клавиатуры
+  * `<item name="keyTextColor">@color/acq_colorKeyText</item>` - цвет текста клавиш
+  * `<item name="keyCircleColor">@color/acq_colorKeyCircle</item>` - цвет выделения клавиш

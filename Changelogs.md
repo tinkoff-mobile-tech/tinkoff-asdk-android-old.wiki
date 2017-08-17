@@ -7,7 +7,7 @@
 * Изменен метод `AcquiringSdk.init(InitRequestBuilder builder)`, теперь он принимает InitRequestBuilder, который необходимо сформировать руками. Другие перегрузки метода - удалены. [Описание InitRequestBuilder](https://github.com/TinkoffCreditSystems/tinkoff-asdk-android/blob/1.2.0/core/src/main/java/ru/tinkoff/acquiring/sdk/requests/InitRequestBuilder.java)
 * Переименован GetstateRequestBuilder -> GetStateRequestBuilder
 * Изменен метод `AcquiringRequest.asMap()` теперь он возвращает `Map<String, Object>`
-* Добавлен классы  `Receipt, Item, Taxation, Tax`
+* Добавлены классы  `Receipt, Item, Taxation, Tax`
 * Исправлено название поля и методов `recurrent`
 * В запрос _Init_ добавлены новые необязательные параметры как `Receipt` и `DATA`. Соответственно добавлены метод `InitRequest` и `InitRequestBuilder` для работы с этими дополнительными параметрами. Параметры можно передать как описываемые классы или JSON строки.
 * Данные параметры можно передать при необходимости на платежную форму с помощью новых методов `PayFormStarter`.

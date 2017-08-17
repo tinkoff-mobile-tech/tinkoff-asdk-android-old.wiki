@@ -12,7 +12,7 @@
 * В запрос _Init_ добавлены новые необязательные параметры как `Receipt` и `DATA`. Соответственно добавлены метод `InitRequest` и `InitRequestBuilder` для работы с этими дополнительными параметрами. Параметры можно передать как описываемые классы или JSON строки.
 * Данные параметры можно передать при необходимости на платежную форму с помощью новых методов `PayFormStarter`.
 * Добавлены новые атрибуты к `KeyView`. Появилась возможность указать цвет текста и цвет выделения клавиши. Атрибуты: `keyTextColor, keyCircleColor`
-* Добавлен стиль `<item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item`> и его дефолтная релизация для стилизации клавиатуры
+* Добавлен стиль `<item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>` и его дефолтная релизация для стилизации клавиатуры
 ```XML
 <style name="AcquiringKeyboardStyle">
         <item name="android:background">@color/acq_colorKeyboardBackground</item>

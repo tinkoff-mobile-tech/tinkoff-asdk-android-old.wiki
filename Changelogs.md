@@ -1,5 +1,5 @@
 # Version 1.2.0
-* Обновлен API URL (переехали на версию №2) для запросов _Charge_, _GetCardList_, _GetState_, _Init_.
+* Обновлен API URL (переехали на версию №2) все запросы  (_Charge_, _FinishAuthorize_, _GetCardList_, _GetState_, _Init_, _RemoveCard_)
   * Тестовый адрес -  https://rest-api-test.tcsbank.ru/v2
   * Боевой - https://securepay.tinkoff.ru/v2
 * Обновлен метод `AcquiringSdk.getUrl(String apiMethod)` теперь он принимает название метода

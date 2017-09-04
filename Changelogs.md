@@ -2,6 +2,7 @@
 * Обновлен API URL (переехали на версию №2) все запросы  (_Charge_, _FinishAuthorize_, _GetCardList_, _GetState_, _Init_, _RemoveCard_)
   * Тестовый адрес -  https://rest-api-test.tcsbank.ru/v2
   * Боевой - https://securepay.tinkoff.ru/v2
+* Добавлен chargeFlag для рекуррентного платежа. Он запускает форму в режиме рекуррентного платежа. Показываются только привязанные карты с rebillId. Ввести данные новой карты нельзя. Вместо метода _FinishAuthorize_, вызывается метод _Charge_.
 * Обновлен метод `AcquiringSdk.getUrl(String apiMethod)` теперь он принимает название метода
 * Обновленное API принимает данные в формате JSON, поэтому изменен Content-type у запросов
 * Изменен метод `AcquiringSdk.init(InitRequestBuilder builder)`, теперь он принимает InitRequestBuilder, который необходимо сформировать руками. Другие перегрузки метода - удалены. [Описание InitRequestBuilder](https://github.com/TinkoffCreditSystems/tinkoff-asdk-android/blob/1.2.0/core/src/main/java/ru/tinkoff/acquiring/sdk/requests/InitRequestBuilder.java)

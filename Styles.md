@@ -17,6 +17,13 @@
         <item name="acqPayFormTitle">@string/acq_screen_title</item>
         <item name="acqCardIcons">@style/AcquiringCardSystemsIcons</item>
         <item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>
+        <!---->
+        <item name="acqPayTitleStyle">@style/AcquiringPayTitleStyle</item>
+        <item name="acqPayDescriptionStyle">@style/AcquiringPayDescriptionStyle</item>
+        <item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>
+        <item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>
+        <item name="acqPayAmountPosition">overFields</item>
+        <item name="acqPayButtonPosition">underFields</item>
 </style>
 ```
 Во всех темах используются стандартные `android:` атрибуты кроме, `acqKeyboardStyle`
@@ -34,3 +41,10 @@
 * `<item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>`- стиль для клавиатуры
   * `<item name="keyTextColor">@color/acq_colorKeyText</item>` - цвет текста клавиш
   * `<item name="keyCircleColor">@color/acq_colorKeyCircle</item>` - цвет выделения клавиш
+======
+* `<item name="acqPayTitleStyle">@style/AcquiringPayTitleStyle</item>` - стиль заголовка 
+* `<item name="acqPayDescriptionStyle">@style/AcquiringPayDescriptionStyle</item>` - стиль описания
+* `<item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>` - стиль для поля ввода email
+* `<item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>` - стиль для secure icons
+* `<item name="acqPayAmountPosition">overFields</item>` - позиция суммы к оплате _`[overFields, onPayButton]`_  (над полями для ввода или на кнопке "Оплатить")
+* `<item name="acqPayButtonPosition">underFields</item>` - позиция кнопки "Оплатить" _`[underFields, onBottom]`_ (под полями для ввода или внизу страницы)

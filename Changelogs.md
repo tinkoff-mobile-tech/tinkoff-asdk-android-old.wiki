@@ -22,3 +22,12 @@
         <item name="keyCircleColor">@color/acq_colorKeyCircle</item>
 </style>
 ```
+* Добавлены стили на форму оплаты:
+  * Заголовок `<item name="acqPayTitleStyle">@style/AcquiringPayTitleStyle</item>`
+  * Описание `<item name="acqPayDescriptionStyle">@style/AcquiringPayDescriptionStyle</item>`
+  * Email `<item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>`
+  * Secure Icons `<item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>`
+  * Позиция суммы к оплате (над полями для ввода или на кнопке "Оплатить")
+`<item name="acqPayAmountPosition">overFields</item>`
+  * Позиция кнопки "Оплатить" (под полями для ввода или внизу страницы)
+`<item name="acqPayButtonPosition">underFields</item>`

@@ -23,7 +23,7 @@
         <item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>
         <item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>
         <item name="acqPayAmountPosition">overFields</item>
-        <item name="acqPayButtonPosition">underFields</item>
+        <item name="acqPayButtonAndIconPosition">buttonUnderFieldsIconsOnBottom</item>
 </style>
 ```
 Во всех темах используются стандартные `android:` атрибуты кроме, `acqKeyboardStyle`
@@ -46,7 +46,7 @@
 * `<item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>` - стиль для поля ввода email
 * `<item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>` - стиль для secure icons
 * `<item name="acqPayAmountPosition">overFields</item>` - позиция суммы к оплате _`[overFields, onPayButton]`_  (над полями для ввода или на кнопке "Оплатить")
-* `<item name="acqPayButtonPosition">underFields</item>` - позиция кнопки "Оплатить" и иконок безопасности
+* `<item name="acqPayButtonAndIconPosition">buttonUnderFieldsIconsOnBottom</item>` - позиция кнопки "Оплатить" и иконок безопасности
   * _`[buttonUnderFieldsIconsOnBottom]`_ - кнопка под полями, а иконка внизу страницы
   * _`[iconsOnBottomButtonUnderIcons]`_ - иконки внизу страницы, а кнопка под иконками
   * _`[iconsUnderFieldsButtonOnBottom]`_ - иконки под полями, а кнопка внизу страницы

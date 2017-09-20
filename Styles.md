@@ -41,10 +41,14 @@
 * `<item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>`- стиль для клавиатуры
   * `<item name="keyTextColor">@color/acq_colorKeyText</item>` - цвет текста клавиш
   * `<item name="keyCircleColor">@color/acq_colorKeyCircle</item>` - цвет выделения клавиш
-======
 * `<item name="acqPayTitleStyle">@style/AcquiringPayTitleStyle</item>` - стиль заголовка 
 * `<item name="acqPayDescriptionStyle">@style/AcquiringPayDescriptionStyle</item>` - стиль описания
 * `<item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>` - стиль для поля ввода email
 * `<item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>` - стиль для secure icons
 * `<item name="acqPayAmountPosition">overFields</item>` - позиция суммы к оплате _`[overFields, onPayButton]`_  (над полями для ввода или на кнопке "Оплатить")
-* `<item name="acqPayButtonPosition">underFields</item>` - позиция кнопки "Оплатить" _`[underFields, onBottom]`_ (под полями для ввода или внизу страницы)
+* `<item name="acqPayButtonPosition">underFields</item>` - позиция кнопки "Оплатить" и иконок безопасности
+  * _`[buttonUnderFieldsIconsOnBottom]`_ - кнопка под полями, а иконка внизу страницы
+  * _`[iconsOnBottomButtonUnderIcons]`_ - иконки внизу страницы, а кнопка под иконками
+  * _`[iconsUnderFieldsButtonOnBottom]`_ - иконки под полями, а кнопка внизу страницы
+  * _`[iconsUnderFieldsButtonUnderIcons]`_ - иконки под полями, а кнопка под иконками
+  * _`[buttonUnderFieldsIconsUnderBottom]`_ - кнопка под полями, а иконки под кнопкой

@@ -36,7 +36,7 @@
 * `<item name="acqItemsStyle">@style/AcquiringListItems</item>` -  стиль ячеек для отображения привязанных карт. Применятся к `LinearLayout` и `FrameLayout`
 * `<item name="acqItemsDividerStyle">@style/AcquiringItemsDivider</item>` - стиль раздилителя ячеек для отображения привязанных карт
 * `<item name="acqPriceLayoutStyle">@style/AcquiringPriceLayoutStyle</item>` - стиль для блока отображаения суммы. Применяется к `LinearLayout`
-* `<item name="acqPayFormTitle">@string/acq_screen_title</item>` - не используется
+* `<item name="acqPayFormTitle">@string/acq_screen_title</item>` - заголовок ActionBar
 * `<item name="acqCardIcons">@style/AcquiringCardSystemsIcons</item>` - не используется
 * `<item name="acqKeyboardStyle">@style/AcquiringKeyboardStyle</item>`- стиль для клавиатуры
   * `<item name="keyTextColor">@color/acq_colorKeyText</item>` - цвет текста клавиш

@@ -30,4 +30,4 @@
   * Позиция суммы к оплате (над полями для ввода или на кнопке "Оплатить")
 `<item name="acqPayAmountPosition">overFields</item>`
   * Позиция кнопки "Оплатить" (под полями для ввода или внизу страницы)
-`<item name="acqPayButtonPosition">underFields</item>`
+`<item name="acqPayButtonAndIconPosition">buttonUnderFieldsIconsOnBottom</item>` - позиция кнопки "Оплатить" и иконок безопасности

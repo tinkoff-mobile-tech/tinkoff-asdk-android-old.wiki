@@ -1,21 +1,33 @@
 # Version 1.3.1
 * Card-IO вынесен в отдельный модуль `compile 'ru.tinkoff.acquiring:card-io:$latestVersion'`. При желании можно предоставить свою реализацию интерфейса `ICameraCardScanner`. Можно посмотреть пример на основе Card-IO: `CameraCardIOScanner`. Указать свою реализацию можно при инициализации формы с помощью `.setCameraCardScanner(new ICameraCardScanner() { ... })`
 * Модуль `:ui` не зависит от модуля `:card-io`
+* Исправлено падение при запросе списка карт, при включенном proguard
+* Добавлены новые атрибуты для `EditCardView`:
+  * `<attr name="cardLogoMargin" format="dimension|reference" />` - отступ для лого карты
+  * `<attr name="cardTextMargin" format="dimension|reference" />` - отступ для номера карты от лого, если он есть
+* Добавлены методы `getIntent()` для `PayFormStarter` и `AttachCardFormStarter, чтобы была возможность изменить вызываемую активити
+* Все методы создания фрагментов помечены как `protected``
+* Добавлен новый стиль для `EditCardView`, который называется `acqCardViewTextStyle`
+* Обработка ситуации, когда при оплате рекуррентного платежа происходит отказ, то система просит подтвердить платеж CVC кодом привязанной карты.
+
 # Version 1.3.0
 * Добавлена форма для привязки карты `AttachCardForm`. Метод использование абсолютно аналогичен запуску `PayFormActivity`. Можно использовать такую же тему.
 * Добавлены методы: `AttachCard`и `AddCard`
 * Добавлены аттрибуты для `EditCardView`:
-  * `<attr name="scanIcon" format="reference" />`
-  * `<attr name="changeModeIcon" format="reference" />`
+  * `<attr name="scanIcon" format="reference" />` -  иконка скинирования
+  * `<attr name="changeModeIcon" format="reference" />` - иконка смены режима просмотра
 * Обновлена библиотека Card-IO до 5.4.1
 * Обновлен модуль сканирования NFC
+
 # Version 1.2.2
 * Возможность указать стиль для активити программно, используя метод `payFormStarter.setTheme(@StyleRes int theme)`
+
 # Version 1.2.1
 * Исправлены баги
 * Форма запускается в обычном режиме, если в режиме рекуррентного платежа нет привязанных карт
 * В списке привязанных карт отображаются только активные карты
 * Всегда отправляется флаг `sendEmail`, раньше отправлялся, если оне был только `true`
+
 # Version 1.2.0
 * Обновлен API URL (переехали на версию №2) все запросы  (_Charge_, _FinishAuthorize_, _GetCardList_, _GetState_, _Init_, _RemoveCard_)
   * Тестовый адрес -  https://rest-api-test.tcsbank.ru/v2

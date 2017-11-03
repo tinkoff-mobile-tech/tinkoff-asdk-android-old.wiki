@@ -1,3 +1,6 @@
+# Version 1.3.1
+* Card-IO вынесен в отдельный модуль `compile 'ru.tinkoff.acquiring:card-io:$latestVersion'`. При желании можно предоставить свою реализацию интерфейса `ICameraCardScanner`. Можно посмотреть пример на основе Card-IO: `CameraCardIOScanner`. Указать свою реализацию можно при инициализации формы с помощью `.setCameraCardScanner(new ICameraCardScanner() { ... })`
+* Модуль `:ui` не зависит от модуля `:card-io`
 # Version 1.3.0
 * Добавлена форма для привязки карты `AttachCardForm`. Метод использование абсолютно аналогичен запуску `PayFormActivity`. Можно использовать такую же тему.
 * Добавлены методы: `AttachCard`и `AddCard`

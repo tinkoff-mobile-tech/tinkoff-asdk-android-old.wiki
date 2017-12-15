@@ -5,8 +5,8 @@
 * Добавлены новые атрибуты для `EditCardView`:
   * `<attr name="cardLogoMargin" format="dimension|reference" />` - отступ для лого карты
   * `<attr name="cardTextMargin" format="dimension|reference" />` - отступ для номера карты от лого, если он есть
-* Добавлены методы `getIntent()` для `PayFormStarter` и `AttachCardFormStarter, чтобы была возможность изменить вызываемую активити
-* Все методы создания фрагментов помечены как `protected``
+* Добавлены методы `getIntent()` для `PayFormStarter` и `AttachCardFormStarter`, чтобы была возможность изменить вызываемую активити
+* Все методы создания фрагментов помечены как `protected`
 * Добавлен новый стиль для `EditCardView`, который называется `acqCardViewTextStyle`
 * Обработка ситуации, когда при оплате рекуррентного платежа происходит отказ, то система просит подтвердить платеж CVC кодом привязанной карты.
 

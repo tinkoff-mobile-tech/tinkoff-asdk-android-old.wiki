@@ -46,6 +46,8 @@
 * `<item name="acqPayEmailStyle">@style/AcquiringPayEmailStyle</item>` - стиль для поля ввода email
 * `<item name="acqPaySecureIconStyle">@style/AcquiringPaySecureIconStyle</item>` - стиль для secure icons
 * `<item name="acqPayAmountPosition">overFields</item>` - позиция суммы к оплате _`[overFields, onPayButton]`_  (над полями для ввода или на кнопке "Оплатить")
+
+Неактуально для версий выше 1.4.0
 * `<item name="acqPayButtonAndIconPosition">buttonUnderFieldsIconsOnBottom</item>` - позиция кнопки "Оплатить" и иконок безопасности
   * _`[buttonUnderFieldsIconsOnBottom]`_ - кнопка под полями, а иконка внизу страницы
   * _`[iconsOnBottomButtonUnderIcons]`_ - иконки внизу страницы, а кнопка под иконками
